@@ -639,7 +639,7 @@ async function getVapid(d, env) {
     v = await generateVapidKeys();
     await d.upsert("app_secrets", [{ name: "vapid", value: JSON.stringify(v) }], "name");
   }
-  vapidCache = { ...v, subject: env.VAPID_SUBJECT || "https://spottersdream.joshnaylor.workers.dev" };
+  vapidCache = { ...v, subject: env.VAPID_SUBJECT || "https://spottersdream.leodis.workers.dev" };
   return vapidCache;
 }
 __name(getVapid, "getVapid");

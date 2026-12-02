@@ -12,7 +12,7 @@
   "triggers": { "crons": ["*/2 * * * *"] },
   "vars": {
     "SUPABASE_URL": "https://mgpuyvbmmzvjzsvpyfhw.supabase.co",
-    "VAPID_SUBJECT": "https://spottersdream.joshnaylor.workers.dev"
+    "VAPID_SUBJECT": "https://spottersdream.leodis.workers.dev"
   },
   // SUPABASE_SECRET_KEY is a secret: add it in the Cloudflare dashboard (Settings -> Variables and Secrets).
   "keep_vars": true,
